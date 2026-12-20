@@ -15,7 +15,7 @@ I build software across AI applications, backend systems and practical web produ
 <td width="50%" valign="top">
 
 ### [Tarkkash](https://github.com/Rrachet/Tarkaash)
-<a href="https://www.tarkkash.com"><img src="https://raw.githubusercontent.com/Rrachet/Tarkaash/main/docs/screenshots/home.webp" alt="Tarkkash home page" width="100%"></a>
+<a href="https://www.tarkkash.com"><img src="assets/tarkkash.webp" alt="Tarkkash home page" width="100%"></a>
 
 **A managed local-services marketplace for Hyderabad.** Customers find trusted independent providers (home bakers, tutors, beauticians, repair technicians) and send one enquiry; Tarkkash coordinates it from request to payment.
 
@@ -41,7 +41,7 @@ I build software across AI applications, backend systems and practical web produ
 <td width="50%" valign="top">
 
 ### [ClinicIT](https://github.com/Rrachet/ClinicIT)
-<a href="https://clinicit.vercel.app"><img src="https://raw.githubusercontent.com/Rrachet/ClinicIT/main/docs/screenshots/home.webp" alt="ClinicIT home page" width="100%"></a>
+<a href="https://clinicit.vercel.app"><img src="assets/clinicit.webp" alt="ClinicIT home page" width="100%"></a>
 
 **Self check-in and live queues for outpatient clinics.** Patients scan a QR code, check in on their phone and see their place in the queue, the estimated wait and which room to go to.
 
